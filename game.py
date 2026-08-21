@@ -82,7 +82,7 @@ class Player(Actor):
 
             self.x = new_x
 
-    # Jump (only when on ground)
+        # Jump (only when on ground)
         if (keyboard.space or keyboard.up or keyboard.w) and self.on_ground:
             self.vy = -PLAYER_JUMP_SPEED
             self.on_ground = False
@@ -211,7 +211,7 @@ class Enemy:
             return
         new_screen().blit('enemy', (self.x, self.y))
 
-player = Player("player", 100, 100)
+player = Player("player", 300, 300)
 # background tile actor (used to get tile size for tiling)
 bg_tile = Actor('background')
 # start background music looping
