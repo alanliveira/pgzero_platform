@@ -1,3 +1,3 @@
 # bin/bash
 
-pgzrun game.py
+PYGAME_DETECT_AVX2=0 pgzrun game.py
